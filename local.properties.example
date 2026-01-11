@@ -1,0 +1,29 @@
+## This file must *NOT* be checked into Version Control Systems,
+## as it contains information specific to your local configuration.
+##
+## Location of the SDK. This is only used by Gradle.
+## For customization when using a Version Control System, please read the
+## header note.
+##
+## INSTRUCTIONS:
+## 1. Copy this file to 'local.properties' (remove .example extension)
+## 2. Update the SDK path below to match your system
+##
+## Windows example:
+# sdk.dir=C\:\\Users\\YourUsername\\AppData\\Local\\Android\\Sdk
+##
+## macOS example:
+# sdk.dir=/Users/YourUsername/Library/Android/sdk
+##
+## Linux example:
+# sdk.dir=/home/YourUsername/Android/Sdk
+##
+## Alternative: Set ANDROID_HOME environment variable instead of using this file
+##
+## Finding your Android SDK location:
+## - Android Studio: File → Settings → Appearance & Behavior → System Settings → Android SDK
+## - Default locations:
+##   * Windows: %LOCALAPPDATA%\Android\Sdk
+##   * macOS: ~/Library/Android/sdk
+##   * Linux: ~/Android/Sdk
+

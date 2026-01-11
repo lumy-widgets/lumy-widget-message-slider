@@ -1,0 +1,80 @@
+{
+  "name": "Message Slider Widget",
+  "description": "Display scrolling/animated messages with support for manual input, RSS feeds, JSON APIs, and Firebase",
+  "version": "1.0.0",
+  "packageName": "io.lumy.widgets.messageslider",
+  "className": "io.lumy.widgets.messageslider.MessageSliderWidget",
+  "author": "Lumy Team",
+  "license": "MIT",
+  "category": "internal",
+  "thumbnailUrl": "https://raw.githubusercontent.com/lumy-widgets/lumy-widget-message-slider/main/screenshots/preview.png",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "sourceType": {
+        "type": "string",
+        "title": "Source Type",
+        "default": "manual",
+        "enum": ["manual", "rss", "json", "firebase"],
+        "enumLabels": ["Manual Messages", "RSS Feed", "JSON API", "Firebase"]
+      },
+      "sourceUrl": {
+        "type": "string",
+        "title": "Source URL",
+        "description": "URL for RSS, JSON, or Firebase source",
+        "format": "url"
+      },
+      "refreshInterval": {
+        "type": "integer",
+        "title": "Refresh Interval (seconds)",
+        "default": 300,
+        "minimum": 30,
+        "maximum": 3600
+      },
+      "messages": {
+        "type": "string",
+        "title": "Messages (JSON Array)",
+        "description": "JSON array of messages for manual source"
+      },
+      "fallbackMessages": {
+        "type": "string",
+        "title": "Fallback Messages (JSON Array)",
+        "description": "Messages to show when external source fails"
+      },
+      "animationStyle": {
+        "type": "string",
+        "title": "Animation Style",
+        "default": "scroll",
+        "enum": ["scroll", "vertical-scroll"],
+        "enumLabels": ["Horizontal Scroll", "Vertical Scroll"]
+      },
+      "scrollSpeed": {
+        "type": "string",
+        "title": "Scroll Speed",
+        "default": "medium",
+        "enum": ["very_slow", "slow", "medium", "fast", "very_fast"],
+        "enumLabels": ["Very Slow", "Slow", "Medium", "Fast", "Very Fast"]
+      },
+      "backgroundColor": {
+        "type": "string",
+        "title": "Background Color",
+        "format": "color",
+        "default": "#000000"
+      },
+      "textColor": {
+        "type": "string",
+        "title": "Text Color",
+        "format": "color",
+        "default": "#FFFFFF"
+      },
+      "fontSize": {
+        "type": "string",
+        "title": "Font Size (pixels)",
+        "default": "48",
+        "pattern": "^[0-9]+$"
+      }
+    }
+  },
+  "requiredPermissions": ["android.permission.INTERNET"]
+}
+

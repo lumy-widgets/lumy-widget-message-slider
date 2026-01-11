@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    
+    <!-- 
+        Meta-data removed for internal widget integration.
+        When used as a library module in android-app, widget metadata
+        is handled by InternalWidgetRegistry instead of manifest.
+    -->
+    <application />
+</manifest>
+
